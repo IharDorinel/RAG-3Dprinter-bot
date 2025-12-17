@@ -1,0 +1,9 @@
+requests
+beautifulsoup4
+tqdm
+sentence-transformers
+faiss-cpu
+google-genai
+aiogram
+nest_asyncio
+numpy

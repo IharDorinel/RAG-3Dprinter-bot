@@ -1,0 +1,7 @@
+pycache/
+.pyc
+.env
+data/raw/
+data/processed/*
+indexes/*
+*.log
